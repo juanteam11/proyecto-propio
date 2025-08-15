@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mosquet - Soluciones Profesionales Multi-Servicio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="logo.svg" alt="Mosquet Global Service" class="logo-img">
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Inicio</a></li>
+                <li><a href="#services" class="nav-link">Servicios</a></li>
+                <li><a href="#about" class="nav-link">Acerca de</a></li>
+                <li><a href="#quote" class="nav-link">Presupuesto</a></li>
+                <li><a href="#contact" class="nav-link">Contacto</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-logo">
+                <img src="logo.svg" alt="Mosquet Global Service" class="hero-logo-img">
+            </div>
+            <h1>Mosquet Global Service</h1>
+            <p>Especialistas en construcción, reformas, fontanería y transporte en Mallorca. Ofrecemos soluciones integrales de calidad con más de 5 años de experiencia.</p>
+            <div class="hero-buttons">
+                <a href="#services" class="cta-button">Explora Nuestros Servicios</a>
+                <a href="#quote" class="quote-button">
+                    <i class="fas fa-calculator"></i> Solicitar Presupuesto
+                </a>
+                <a href="tel:+34614728343" class="contact-button">
+                    <i class="fas fa-phone"></i> Llamar Ahora
+                </a>
+                <a href="mailto:mosquet.team@gmail.com" class="email-button">
+                    <i class="fas fa-envelope"></i> Enviar Email
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Nuestros Servicios</h2>
+            <div class="services-grid">
+                <!-- Construcción y Mantenimiento -->
+                <div class="service-card expandable" data-service="construccion">
+                    <div class="service-icon">
+                        <i class="fas fa-hard-hat"></i>
+                    </div>
+                    <h3>Construcción y Mantenimiento</h3>
+                    <p>Servicios integrales de construcción, reformas y mantenimiento para tu hogar o empresa.</p>
+                    <div class="expand-icon">
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="service-details" id="construccion-details">
+                        <ul>
+                            <li><i class="fas fa-shield-alt"></i> Impermeabilización de terrazas y fachadas</li>
+                            <li><i class="fas fa-paint-roller"></i> Reformas y pintura</li>
+                            <li><i class="fas fa-wrench"></i> Reparaciones de fontanería y electricidad</li>
+                            <li><i class="fas fa-solar-panel"></i> Instalación de climatización y placas solares</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Transporte y Logística -->
+                <div class="service-card expandable" data-service="transporte">
+                    <div class="service-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Transporte y Logística</h3>
+                    <p>Soluciones completas de transporte, mudanzas y logística empresarial en Mallorca.</p>
+                    <div class="expand-icon">
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="service-details" id="transporte-details">
+                        <ul>
+                            <li><i class="fas fa-boxes"></i> Mudanzas y portes locales</li>
+                            <li><i class="fas fa-shipping-fast"></i> Transporte urgente de mercancías</li>
+                            <li><i class="fas fa-utensils"></i> Entrega de suministros para empresas (hostelería, obras, eventos)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Limpieza y Servicios Turísticos -->
+                <div class="service-card expandable" data-service="limpieza">
+                    <div class="service-icon">
+                        <i class="fas fa-broom"></i>
+                    </div>
+                    <h3>Limpieza y Servicios Turísticos</h3>
+                    <p>Servicios especializados de limpieza y mantenimiento para el sector turístico y residencial.</p>
+                    <div class="expand-icon">
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="service-details" id="limpieza-details">
+                        <ul>
+                            <li><i class="fas fa-bed"></i> Limpieza de villas, apartamentos vacacionales y hoteles</li>
+                            <li><i class="fas fa-hammer"></i> Limpieza de fin de obra</li>
+                            <li><i class="fas fa-seedling"></i> Mantenimiento de jardines y piscinas</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Servicios a Empresas -->
+                <div class="service-card expandable" data-service="empresas">
+                    <div class="service-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>Servicios a Empresas</h3>
+                    <p>Apoyo integral para empresas: gestión, marketing digital y soporte administrativo.</p>
+                    <div class="expand-icon">
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="service-details" id="empresas-details">
+                        <ul>
+                            <li><i class="fas fa-calendar-check"></i> Gestión de reservas y atención al cliente</li>
+                            <li><i class="fas fa-globe"></i> Marketing digital básico (creación de web, redes sociales)</li>
+                            <li><i class="fas fa-file-invoice"></i> Soporte administrativo y facturación</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Acerca de Mosquet</h2>
+                    <p>Con más de 5 años de experiencia en el sector, Mosquet ha estado ofreciendo servicios integrales de construcción, reformas y transporte en Mallorca. Nuestro equipo de profesionales se dedica a brindar soluciones de calidad que superan las expectativas de nuestros clientes.</p>
+                    <div class="stats">
+                        <div class="stat">
+                            <h3>500+</h3>
+                            <p>Proyectos Completados</p>
+                        </div>
+                        <div class="stat">
+                            <h3>250+</h3>
+                            <p>Clientes Satisfechos</p>
+                        </div>
+                        <div class="stat">
+                            <h3>15+</h3>
+                            <p>Miembros del Equipo</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-building"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote Request Section -->
+    <section id="quote" class="quote-section">
+        <div class="container">
+            <h2 class="section-title">Solicita tu Presupuesto</h2>
+            <div class="quote-intro">
+                <p>¿Necesitas un presupuesto personalizado? Completa el siguiente formulario con todos los detalles de tu proyecto y nos pondremos en contacto contigo lo antes posible para ofrecerte la mejor solución.</p>
+            </div>
+            <div class="quote-content">
+                <div class="quote-benefits">
+                    <h3>¿Por qué elegirnos?</h3>
+                    <div class="benefits-list">
+                        <div class="benefit-item">
+                            <div class="benefit-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="benefit-text">
+                                <h4>Respuesta Rápida</h4>
+                                <p>Te respondemos en menos de 24 horas con un presupuesto detallado.</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item">
+                            <div class="benefit-icon">
+                                <i class="fas fa-euro-sign"></i>
+                            </div>
+                            <div class="benefit-text">
+                                <h4>Sin Compromiso</h4>
+                                <p>El presupuesto es totalmente gratuito y sin obligación de contratación.</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item">
+                            <div class="benefit-icon">
+                                <i class="fas fa-handshake"></i>
+                            </div>
+                            <div class="benefit-text">
+                                <h4>Asesoramiento Personalizado</h4>
+                                <p>Te ayudamos a elegir la mejor opción para tu proyecto específico.</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item">
+                            <div class="benefit-icon">
+                                <i class="fas fa-tools"></i>
+                            </div>
+                            <div class="benefit-text">
+                                <h4>Profesionales Cualificados</h4>
+                                <p>Nuestro equipo cuenta con más de 5 años de experiencia en el sector.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="quote-form-container">
+                    <form class="quote-form" id="quoteForm">
+                        <div class="form-header">
+                            <h3>Datos del Cliente</h3>
+                            <p>Por favor, completa todos los campos marcados con *</p>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="clientName">Nombre Completo *</label>
+                            <input type="text" id="clientName" name="clientName" required>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group half">
+                                <label for="clientEmail">Correo Electrónico *</label>
+                                <input type="email" id="clientEmail" name="clientEmail" required>
+                            </div>
+                            <div class="form-group half">
+                                <label for="clientPhone">Teléfono *</label>
+                                <input type="tel" id="clientPhone" name="clientPhone" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="clientAddress">Dirección Completa *</label>
+                            <input type="text" id="clientAddress" name="clientAddress" placeholder="Calle, número, ciudad, código postal" required>
+                        </div>
+                        
+                        <div class="form-separator">
+                            <h3>Detalles del Proyecto</h3>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="serviceType">Tipo de Servicio *</label>
+                            <select id="serviceType" name="serviceType" required>
+                                <option value="">-- Selecciona un servicio --</option>
+                                <option value="construccion">Construcción y Mantenimiento</option>
+                                <option value="transporte">Transporte y Logística</option>
+                                <option value="limpieza">Limpieza y Servicios Turísticos</option>
+                                <option value="empresas">Servicios a Empresas</option>
+                                <option value="otro">Otro (especificar en descripción)</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group half">
+                                <label for="urgency">Urgencia del Proyecto *</label>
+                                <select id="urgency" name="urgency" required>
+                                    <option value="">-- Selecciona --</option>
+                                    <option value="urgente">Urgente (1-3 días)</option>
+                                    <option value="normal">Normal (1-2 semanas)</option>
+                                    <option value="flexible">Flexible (más de 2 semanas)</option>
+                                </select>
+                            </div>
+                            <div class="form-group half">
+                                <label for="budget">Presupuesto Aproximado</label>
+                                <select id="budget" name="budget">
+                                    <option value="">-- Opcional --</option>
+                                    <option value="0-500">0 - 500€</option>
+                                    <option value="500-1000">500 - 1.000€</option>
+                                    <option value="1000-2500">1.000 - 2.500€</option>
+                                    <option value="2500-5000">2.500 - 5.000€</option>
+                                    <option value="5000+">Más de 5.000€</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="projectDescription">Descripción Detallada del Proyecto *</label>
+                            <textarea 
+                                id="projectDescription" 
+                                name="projectDescription" 
+                                rows="6" 
+                                placeholder="Por favor, describe tu proyecto con el mayor detalle posible: qué necesitas, ubicación específica, materiales preferidos, fechas importantes, etc. Cuanta más información nos proporciones, mejor podremos ajustar nuestro presupuesto a tus necesidades."
+                                required
+                            ></textarea>
+                            <small class="char-counter">0 / 1000 caracteres</small>
+                        </div>
+                        
+                        <div class="form-group checkbox-group">
+                            <label class="checkbox-container">
+                                <input type="checkbox" id="privacyAccept" name="privacyAccept" required>
+                                <span class="checkmark"></span>
+                                He leído y acepto la <a href="#" target="_blank">política de privacidad</a> y el tratamiento de mis datos personales.
+                            </label>
+                        </div>
+                        
+                        <div class="form-group checkbox-group">
+                            <label class="checkbox-container">
+                                <input type="checkbox" id="newsletter" name="newsletter">
+                                <span class="checkmark"></span>
+                                Deseo recibir información sobre ofertas y novedades de Mosquet (opcional).
+                            </label>
+                        </div>
+                        
+                        <div class="form-actions">
+                            <button type="submit" class="quote-submit-btn">
+                                <i class="fas fa-paper-plane"></i>
+                                Solicitar Presupuesto
+                            </button>
+                            <p class="form-note">* Nos comprometemos a responder en un plazo máximo de 24 horas.</p>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Ponte en Contacto</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Dirección</h4>
+                            <p>Palma de Mallorca, España<br>07006 Islas Baleares</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Teléfono</h4>
+                            <p><a href="tel:+34614728343" style="color: inherit; text-decoration: none;">+34 614 728 343</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p><a href="mailto:mosquet.team@gmail.com" style="color: inherit; text-decoration: none;">mosquet.team@gmail.com</a></p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="Tu Nombre" required>
+                    <input type="email" placeholder="Tu Email" required>
+                    <input type="text" placeholder="Asunto" required>
+                    <textarea placeholder="Tu Mensaje" rows="5" required></textarea>
+                    <button type="submit">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Mosquet</h3>
+                    <p>Soluciones profesionales multi-servicio para las necesidades de tu negocio.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Servicios</h4>
+                    <ul>
+                        <li><a href="#">Construcción y Mantenimiento</a></li>
+                        <li><a href="#">Transporte y Logística</a></li>
+                        <li><a href="#">Limpieza y Servicios Turísticos</a></li>
+                        <li><a href="#">Servicios a Empresas</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Empresa</h4>
+                    <ul>
+                        <li><a href="#">Acerca de Nosotros</a></li>
+                        <li><a href="#">Nuestro Equipo</a></li>
+                        <li><a href="#">Carreras</a></li>
+                        <li><a href="#">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 Mosquet. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
